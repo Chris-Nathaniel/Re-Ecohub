@@ -119,7 +119,7 @@ export default function App() {
     email: 'kenzen018@gmail.com',
     phone: '+62 821 5555 1212',
     points: 12450, // Proud 12,450 points on start!
-    rupiah: 249000, // Separate cash balance Rp 249.000
+    rupiah: 350000, // Separate cash balance Rp 350.000
     packageType: 'Gratis'
   });
   const [pickups, setPickups] = useState<Pickup[]>(INITIAL_PICKUPS);
